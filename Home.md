@@ -1,0 +1,2 @@
+
+[Czujnik parametrów muru](xxx)
