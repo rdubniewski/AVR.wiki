@@ -1,2 +1,2 @@
 
-[Czujnik parametrów muru](xxx)
+[Czujnik parametrów muru](CPM)
